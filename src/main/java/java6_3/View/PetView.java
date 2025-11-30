@@ -50,7 +50,7 @@ public class PetView extends Application {
     public void redraw(double petX, double petY) {
         gc.clearRect(0, 0, SIZE, SIZE);
         imageX = petX;
-        imageY = petY;
+        imageY = petY; //idk
         gc.drawImage(image, petX, petY);
     }
 

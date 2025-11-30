@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="424.0" prefWidth="628.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="java6_4.Controller.NotebookController">
+
+    <top>
+        <Label text="Notebook App" BorderPane.alignment="CENTER" />
+    </top>
+
+    <center>
+        <SplitPane orientation="VERTICAL">
+            <items>
+                <AnchorPane>
+                    <children>
+
+                        <ListView fx:id="listView" layoutX="14.0" layoutY="69.0" prefHeight="250" prefWidth="130" />
+
+
+                        <HBox layoutX="163" layoutY="14" style="-fx-border-color:#cccccc; -fx-border-width:2;">
+                            <children>
+                                <Label text="Title" />
+                                <TextField fx:id="textField" prefHeight="26.0" prefWidth="135.0" />
+                            </children>
+                        </HBox>
+
+                        <TextArea fx:id="textArea" layoutX="157.0" layoutY="104.0" prefHeight="198.0" prefWidth="456.0" />
+
+                        <Button fx:id="addButton" layoutX="544" layoutY="307" onAction="#addNote" text="Add Note" />
+
+                    </children>
+
+                </AnchorPane>
+            </items>
+        </SplitPane>
+    </center>
+
+</BorderPane>
