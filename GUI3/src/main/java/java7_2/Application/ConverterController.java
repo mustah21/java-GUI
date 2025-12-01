@@ -57,4 +57,8 @@ public class ConverterController {
 
         return amountInUsd * targetRate;
     }
+    public List<String> getAllAbbreviations() {
+        return currencyDao.getAllAbbreviations();
+    }
+
 }

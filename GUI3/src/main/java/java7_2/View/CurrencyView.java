@@ -10,6 +10,9 @@ import javafx.scene.control.*;
 import javafx.scene.layout.GridPane;
 import javafx.stage.Stage;
 
+import java.util.ArrayList;
+import java.util.List;
+
 
 public class CurrencyView extends Application {
     private Label resultLabel = new Label("");
@@ -26,9 +29,11 @@ public class CurrencyView extends Application {
     public void setAmountTwo(int text) {
         amountTwo.setText(String.valueOf(text));
     }
+
     public void setAmountOne(int text) {
         amountOne.setText(String.valueOf(text));
     }
+
     public String getAmountTwo() {
         return amountTwo.getText();
     }
@@ -41,6 +46,7 @@ public class CurrencyView extends Application {
         amountOne.setText("");
         amountTwo.setText("");
     }
+
     public String getSourceCurrency() {
         return comboBox1.getValue();
     }
@@ -51,6 +57,15 @@ public class CurrencyView extends Application {
 
     public void start(Stage window) {
         this.controller = new ConverterController(this, new CurrencyDao());
+        List<String> allCurrencies = new ArrayList<>();
+        try {
+            allCurrencies = controller.getAllAbbreviations();
+        } catch (RuntimeException e) {
+            showMessage("ERROR: Could not load currencies. Database may be unavailable.");
+        }
+
+        comboBox1.getItems().addAll(allCurrencies);
+        comboBox2.getItems().addAll(allCurrencies);
 
         Button clearBtn = new Button("Clear");
         Button convertButton = new Button("Convert");
@@ -73,9 +88,7 @@ public class CurrencyView extends Application {
         }));
 
 
-        comboBox1.getItems().addAll("USD", "EUR", "GBP");
         comboBox1.setValue("USD");
-        comboBox2.getItems().addAll("USD", "EUR", "GBP");
         comboBox2.setValue("EUR");
 
         GridPane gridPane = new GridPane();

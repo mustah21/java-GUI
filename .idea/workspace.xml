@@ -4,28 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="cc0b2276-8d26-43c0-9db3-340fe459716c" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/data_source_mapping.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/sqldialects.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/GUI3/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_1/Controller/DictionaryController.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_1/Main.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_1/Model/Dictionary.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_1/View/DictionaryView.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_2/Controller/ConverterController.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_2/Main.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_2/Model/Converter.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_2/View/CurrencyView.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_3/Controller/PetController.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_3/Main.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_3/Model/PetModel.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_3/View/PetView.class" beforeDir="false" />
-    </list>
+    <list default="true" id="cc0b2276-8d26-43c0-9db3-340fe459716c" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -119,7 +98,7 @@
       <updated>1764590556760</updated>
       <workItem from="1764590558138" duration="812000" />
       <workItem from="1764599813377" duration="14774000" />
-      <workItem from="1764617692958" duration="8322000" />
+      <workItem from="1764617692958" duration="8841000" />
     </task>
     <servers />
   </component>

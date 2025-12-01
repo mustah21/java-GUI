@@ -21,13 +21,4 @@ public class MariaDbConnection {
         return connection;
     }
 
-    public static void terminate() {
-        if (connection != null) {
-            try {
-                connection.close();
-            } catch (SQLException e) {
-                System.out.println("Error closing connection: " + e);
-            }
-        }
-    }
 }
