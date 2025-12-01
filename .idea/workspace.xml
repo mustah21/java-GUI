@@ -5,69 +5,62 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="cc0b2276-8d26-43c0-9db3-340fe459716c" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/data_source_mapping.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sqldialects.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/GUI3/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/GUI/java6_1/Controller/DictionaryController.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/GUI/java6_1/Main.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/GUI/java6_1/Model/Dictionary.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/GUI/java6_1/View/DictionaryView.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/GUI/java6_2/Controller/ConverterController.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/GUI/java6_2/Main.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/GUI/java6_2/Model/Converter.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/GUI/java6_2/View/CurrencyView.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/GUI/java6_3/Controller/PetController.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/GUI/java6_3/Main.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/GUI/java6_3/Model/PetModel.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/GUI/java6_3/View/PetView.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/GUI/java6_4/Controller/NotebookController.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/GUI/java6_4/Model/Note.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/GUI/java6_4/Model/Notebook.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/GUI/java6_4/View/NoteBookView.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/java6_1/Controller/DictionaryController.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/java6_1/Main.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/java6_1/Model/Dictionary.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/java6_1/View/DictionaryView.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/java6_2/Controller/ConverterController.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/java6_2/Main.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/java6_2/Model/Converter.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/java6_2/View/CurrencyView.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/java6_3/Controller/PetController.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/java6_3/Main.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/java6_3/Model/PetModel.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/java6_3/View/PetView.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/java6_4/Controller/NotebookController.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/java6_4/Model/Note.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/java6_4/Model/Notebook.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/java6_4/View/NoteBookView.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/notebook.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_1/Controller/DictionaryController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_1/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_1/Model/Dictionary.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_1/View/DictionaryView.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_2/Controller/ConverterController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_2/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_2/Model/Converter.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_2/View/CurrencyView.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_3/Controller/PetController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_3/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_3/Model/PetModel.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GUI/src/main/java6_3/View/PetView.class" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "mustah21"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;mustah21&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/mustah21/java-GUI.git",
-    "accountId": "f0f74886-91b9-41e2-86bc-5dbe314669b5"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/mustah21/java-GUI.git&quot;,
+    &quot;accountId&quot;: &quot;f0f74886-91b9-41e2-86bc-5dbe314669b5&quot;
   }
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 2
-}]]></component>
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
   <component name="ProjectId" id="36F7dwmcl5iQM4M92nXrhBd9QHg" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -75,21 +68,40 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.CurrencyView.executor": "Debug",
     "Application.Main.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Metropolia/Second Year/Semester 1/Java/OOP/UI",
+    "last_opened_file_path": "C:/Metropolia/Second Year/Semester 1/Java/OOP/UI/GUI2/src/main/java/java7_2",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
     "project.structure.last.edited": "Modules",
     "project.structure.proportion": "0.15",
     "project.structure.side.proportion": "0.28957915",
     "settings.editor.selected.configurable": "configurable.group.appearance",
     "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "mariadb",
+      "mysql"
+    ]
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Metropolia\Second Year\Semester 1\Java\OOP\UI\GUI2\src\main\java\java7_2" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -105,11 +117,24 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1764590556760</updated>
-      <workItem from="1764590558138" duration="163000" />
+      <workItem from="1764590558138" duration="812000" />
+      <workItem from="1764599813377" duration="14774000" />
+      <workItem from="1764617692958" duration="8322000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
 </project>
