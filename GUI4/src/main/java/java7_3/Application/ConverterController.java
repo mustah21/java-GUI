@@ -1,9 +1,8 @@
-package java7_2.Application;
+package java7_3.Application;
 
-import java7_2.Dao.CurrencyDao;
-import java7_2.View.CurrencyView;
-
-import java.sql.SQLException;
+import java7_3.Dao.CurrencyDao;
+import java7_3.Entity.Currencies;
+import java7_3.View.CurrencyView;
 import java.util.List;
 
 public class ConverterController {
@@ -28,14 +27,14 @@ public class ConverterController {
                 int result = (int)(performConversion(amount, sourceCode, targetCode));
                 view.setAmountTwo(result);
             } else if (!amountTwo.isEmpty()) {
-                double amount = Double.parseDouble(amountOne);
+                double amount = Double.parseDouble(amountTwo);
                 int result = (int)(performConversion(amount, sourceCode, targetCode));
                 view.setAmountOne(result);
 
             } else {
                 view.showMessage("Please enter an amount");
             }
-        } catch (SQLException e) {
+        } catch (RuntimeException e) {
             view.showMessage("Please enter a valid amount");
         }
     }
@@ -44,20 +43,42 @@ public class ConverterController {
         view.clearFields();
     }
 
-    public double performConversion(double amount, String sourceCode, String targetCode) throws SQLException {
+    public double performConversion(double amount, String sourceCode, String targetCode) {
         double sourceRate = currencyDao.getRate(sourceCode);
         double targetRate = currencyDao.getRate(targetCode);
 
         if (sourceRate == 0 || targetRate == 0) {
-            throw new SQLException("Currency rate not found for conversion.");
+            throw new RuntimeException("Currency rate not found for conversion.");
         }
-        ;
-        double amountInUsd = amount / sourceRate;
 
+        double amountInUsd = amount / sourceRate;
         return amountInUsd * targetRate;
     }
     public List<String> getAllAbbreviations() {
         return currencyDao.getAllAbbreviations();
+    }
+
+    public void handleAddCurrency(String abbr, double rate) {
+        if (abbr == null || abbr.isEmpty()) {
+            view.showMessage("Currency abbreviation cannot be empty.");
+            return;
+        }
+
+        if (rate <= 0) {
+            view.showMessage("Rate must be a positive number.");
+            return;
+        }
+
+        try {
+            Currencies c = new Currencies(abbr, rate);
+            currencyDao.persist(c);
+            view.showMessage("Currency added: " + abbr);
+            view.refreshCurrencyList(currencyDao.getAllAbbreviations());
+
+        } catch (Exception e) {
+            view.showMessage("Error inserting currency into database.");
+            e.printStackTrace();
+        }
     }
 
 }

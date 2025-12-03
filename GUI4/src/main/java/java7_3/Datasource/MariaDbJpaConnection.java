@@ -11,8 +11,16 @@ public class MariaDbJpaConnection {
     public static EntityManager getInstance() {
         if (em == null) {
             if (emf == null) {
-                emf = Persistence.createEntityManagerFactory("CurrencyMariaDbUnit");
+                try {
+                    emf = Persistence.createEntityManagerFactory("CurrencyMariaDbUnit");
+                } catch (Exception e) {
+                    System.err.println("FATAL: Could not initialize EntityManagerFactory.");
+                    e.printStackTrace(); // idk what the fck is happening here
+                }
             } else {
+                em = emf.createEntityManager();
+            }
+            if (emf != null) {
                 em = emf.createEntityManager();
             }
         }

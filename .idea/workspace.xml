@@ -4,7 +4,25 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="cc0b2276-8d26-43c0-9db3-340fe459716c" name="Changes" comment="" />
+    <list default="true" id="cc0b2276-8d26-43c0-9db3-340fe459716c" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/GUI5/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/UI.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/UI.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/3b7e034a-b28e-40ca-8eee-174caaeb2be4.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/3b7e034a-b28e-40ca-8eee-174caaeb2be4.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GUI4.iml" beforeDir="false" afterPath="$PROJECT_DIR$/GUI5.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GUI4/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/GUI4/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GUI4/src/main/java/java7_3/Application/ConverterController.java" beforeDir="false" afterPath="$PROJECT_DIR$/GUI4/src/main/java/java7_3/Application/ConverterController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GUI4/src/main/java/java7_3/Dao/CurrencyDao.java" beforeDir="false" afterPath="$PROJECT_DIR$/GUI4/src/main/java/java7_3/Dao/CurrencyDao.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GUI4/src/main/java/java7_3/Datasource/MariaDbJpaConnection.java" beforeDir="false" afterPath="$PROJECT_DIR$/GUI4/src/main/java/java7_3/Datasource/MariaDbJpaConnection.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GUI4/src/main/java/java7_3/Entity/Currencies.java" beforeDir="false" afterPath="$PROJECT_DIR$/GUI4/src/main/java/java7_3/Entity/Currencies.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GUI4/src/main/java/java7_3/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/GUI4/src/main/java/java7_3/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GUI4/src/main/java/java7_3/View/CurrencyView.java" beforeDir="false" afterPath="$PROJECT_DIR$/GUI4/src/main/java/java7_3/View/CurrencyView.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,6 +31,7 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="FxmlFile" />
         <option value="Class" />
       </list>
     </option>
@@ -45,39 +64,42 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.CurrencyView.executor": "Debug",
-    "Application.Main.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Metropolia/Second Year/Semester 1/Java/OOP/UI/GUI2/src/main/java/java7_2",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.28957915",
-    "settings.editor.selected.configurable": "configurable.group.appearance",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.CurrencyView.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Unnamed.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Metropolia/Second Year/Semester 1/Java/OOP/UI/GUI5&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.28957915&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;configurable.group.appearance&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
-  "keyToStringList": {
-    "DatabaseDriversLRU": [
-      "mariadb",
-      "mysql"
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mariadb&quot;,
+      &quot;mysql&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Metropolia\Second Year\Semester 1\Java\OOP\UI\GUI5" />
+      <recent name="C:\Metropolia\Second Year\Semester 1\Java\OOP\UI\GUI4\src\main\java" />
       <recent name="C:\Metropolia\Second Year\Semester 1\Java\OOP\UI\GUI2\src\main\java\java7_2" />
     </key>
   </component>
@@ -98,7 +120,11 @@
       <updated>1764590556760</updated>
       <workItem from="1764590558138" duration="812000" />
       <workItem from="1764599813377" duration="14774000" />
-      <workItem from="1764617692958" duration="8841000" />
+      <workItem from="1764617692958" duration="9369000" />
+      <workItem from="1764678161783" duration="15294000" />
+      <workItem from="1764696645039" duration="176000" />
+      <workItem from="1764772194228" duration="6210000" />
+      <workItem from="1764778782753" duration="3050000" />
     </task>
     <servers />
   </component>
@@ -115,5 +141,10 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/UI$Main.ic" NAME="Main Coverage Results" MODIFIED="1764778651782" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>java7_4.*</FILTER>
+    </SUITE>
   </component>
 </project>

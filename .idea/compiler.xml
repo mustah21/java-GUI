@@ -10,5 +10,8 @@
         <module name="GUI2" />
       </profile>
     </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="GUI5" target="25" />
+    </bytecodeTargetLevel>
   </component>
 </project>

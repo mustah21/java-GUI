@@ -1,51 +1,44 @@
-package java7_2.Dao;
+package java7_3.Dao;
 
-import java7_2.Datasource.MariaDbConnection;
+import java7_3.Entity.Currencies;
 
-import java.sql.*;
-import java.util.ArrayList;
 import java.util.List;
+
+
+import jakarta.persistence.EntityManager;
+import java7_3.Datasource.MariaDbJpaConnection;
 
 
 public class CurrencyDao {
 
-    public List<String> getAllAbbreviations() {
-        List<String> list = new ArrayList<>();
-        String sql = "SELECT abbreviation FROM currencies";
-        Connection conn = MariaDbConnection.getConnection();
-        try (
-             Statement stmt = conn.createStatement();
-             ResultSet rs = stmt.executeQuery(sql)) {
-            while (rs.next()) {
-                list.add(rs.getString("abbreviation"));
-            }
-        } catch (SQLException e) {
-            System.err.println("Database error");
-        }
-        return list;
+    public void persist(Currencies currency) {
+        EntityManager em = MariaDbJpaConnection.getInstance();
+        em.getTransaction().begin();
+        em.persist(currency);
+        em.getTransaction().commit();
     }
 
+    public List<String> getAllAbbreviations() {
+        EntityManager em = MariaDbJpaConnection.getInstance();
+        List<String> abbreviations = em.createQuery("select c.abbreviation from Currencies c", String.class).getResultList();
+        return abbreviations;
+    }
 
     public double getRate(String abbreviation) {
-        String sql = "select rate from currencies where abbreviation = ?";
-        Connection connection = MariaDbConnection.getConnection();
+        EntityManager em = MariaDbJpaConnection.getInstance();
 
-        try (PreparedStatement ps = connection.prepareStatement((sql))) {
+        try {
+            Double rate = em.createQuery(
+                            "select c.rate from Currencies c where c.abbreviation = :abbr", Double.class)
+                    .setParameter("abbr", abbreviation)
+                    .getSingleResult();
 
-            ps.setString(1, abbreviation);
-            ResultSet resultSet = ps.executeQuery();
-            if (resultSet.next()) {
-                double rate = resultSet.getDouble("rate");
-                System.out.println("Rate found for " + abbreviation + ": " + rate);
-                return rate;
-            } else {
-                System.err.println("Currency not found in DB: " + abbreviation);
-            }
-        } catch (SQLException e) {
-            throw new RuntimeException(e);
+            return rate;
+
+        } catch (jakarta.persistence.NoResultException e) {
+            System.err.println("Currency not found for abbreviation: " + abbreviation);
+            return 0.0;
         }
-        return -1;
     }
-
 
 }

@@ -1,12 +1,21 @@
-package java7_2.View;
+package java7_3.View;
 
-import java7_2.Application.ConverterController;
-import java7_2.Dao.CurrencyDao;
+import java7_3.Application.ConverterController;
+import java7_3.Dao.CurrencyDao;
+import java7_3.Entity.Currencies;
 import javafx.application.Application;
 import javafx.geometry.Pos;
 import javafx.scene.Scene;
+import javafx.scene.control.*;
+import javafx.scene.control.Button;
+import javafx.scene.control.Label;
+import javafx.scene.control.TextField;
 import javafx.scene.layout.GridPane;
+import javafx.stage.Modality;
 import javafx.stage.Stage;
+
+import java.awt.*;
+import java.util.*;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -19,6 +28,8 @@ public class CurrencyView extends Application {
     public TextField amountOne = new TextField();
     private ComboBox<String> comboBox1 = new ComboBox<>();
     private ComboBox<String> comboBox2 = new ComboBox<>();
+    public Button saveButton;
+
 
     public void showMessage(String text) {
         resultLabel.setText(text);
@@ -53,12 +64,71 @@ public class CurrencyView extends Application {
         return comboBox2.getValue();
     }
 
+    private void showAddCurrencyStage() {
+        Stage newStage = new Stage();
+        newStage.initModality(Modality.APPLICATION_MODAL); //chatgpt did this idk what this means
+        newStage.setTitle("Add New Currency");
+
+        TextField abbrField = new TextField();
+        abbrField.setPromptText("Currency abbreviation");
+
+        TextField rateField = new TextField();
+        rateField.setPromptText("Rate to USD (only)");
+
+        Button saveButton = new Button("Save");
+        Button cancelButton = new Button("Cancel");
+
+        Label messageLabel = new Label();
+
+        GridPane grid = new GridPane();
+        grid.setAlignment(Pos.CENTER);
+        grid.setVgap(10);
+        grid.setHgap(10);
+
+        grid.add(new Label("Abbreviation:"), 0, 0);
+        grid.add(abbrField, 1, 0);
+
+        grid.add(new Label("Rate:"), 0, 1);
+        grid.add(rateField, 1, 1);
+
+        grid.add(saveButton, 0, 3);
+        grid.add(cancelButton, 1, 3);
+
+        grid.add(messageLabel, 0, 4, 2, 1);
+
+        saveButton.setOnAction(event -> {
+            try {
+                String abbr = abbrField.getText().trim();
+                double rate = Double.parseDouble(rateField.getText());
+
+                controller.handleAddCurrency(abbr, rate);
+                newStage.close();
+
+            } catch (NumberFormatException e) {
+                messageLabel.setText("Rate must be numeric.");
+            }
+        });
+
+        cancelButton.setOnAction(e -> newStage.close());
+
+        Scene scene = new Scene(grid, 350, 200);
+        newStage.setScene(scene);
+        newStage.showAndWait();
+    }
+
+
+    public void refreshCurrencyList(List<String> abbreviations) {
+        comboBox1.getItems().setAll(abbreviations);
+        comboBox2.getItems().setAll(abbreviations);
+    }
+
     public void start(Stage window) {
         this.controller = new ConverterController(this, new CurrencyDao());
         List<String> allCurrencies = new ArrayList<>();
         try {
             allCurrencies = controller.getAllAbbreviations();
         } catch (RuntimeException e) {
+            e.printStackTrace();
             showMessage("ERROR: Could not load currencies. Database may be unavailable.");
         }
 
@@ -67,7 +137,9 @@ public class CurrencyView extends Application {
 
         Button clearBtn = new Button("Clear");
         Button convertButton = new Button("Convert");
+        Button addBtn = new Button("Add Currency");
         convertButton.setPrefWidth(315);
+
 
         amountOne.setPromptText("Enter amount");
         amountTwo.setPromptText("Enter amount");
@@ -111,13 +183,20 @@ public class CurrencyView extends Application {
             controller.handleClear();
         });
 
-        gridPane.add(convertButton, 0, 4);
-        gridPane.add(clearBtn, 5, 4);
+        addBtn.setOnAction(event -> {
+            showAddCurrencyStage();
+        });
 
-        Scene scene = new Scene(gridPane, 430, 300);
+        gridPane.add(convertButton, 0, 4);
+        gridPane.add(clearBtn, 5, 1);
+        gridPane.add(addBtn, 5, 4);
+
+
+        Scene scene = new Scene(gridPane, 600, 300);
         window.setTitle("Currency Converter");
         window.setScene(scene);
         window.show();
 
     }
 }
+
